@@ -3,7 +3,7 @@ layout: page
 title: Memory problems
 parent_title: Troubleshooting
 permalink: /troubleshooting/memory-problems.html
-modification_time: 2015-08-05T12:00:35+00:00
+modification_time: 2026-12-28T10:17:55+02:00
 ---
 
 mPDF uses a lot of memory on the server. If you get an error message that you have 
@@ -18,7 +18,7 @@ generate a smaller <span class="filename">mpdf.php</span> file.
 * set <a href="{{ "/reference/mpdf-variables/simpletables.html" | prepend: site.baseurl }}">simpleTables</a> if you are 
   using large tables and do not require complex borders or padding setting 
 * <a href="{{ "/reference/mpdf-variables/packtabledata.html" | prepend: site.baseurl }}">packTabledata</a> can save 
-  considerably on memory usage, BUT at a significant cost in processing time 
+  considerably on memory usage, at a small cost in processing time 
 
 
 # PHP 5.3.x on Windows
